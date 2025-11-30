@@ -1,0 +1,385 @@
+@charset "UTF-8";
+
+@font-face {
+  font-family: 'Stockport';
+  src: url(../fontes/stockport_serif/Stockport\ -\ SS\ 1\ Personal.otf) format('truetype');
+}
+@font-face {
+  font-family: 'Globet';
+  src: url(../fontes/globet/Globet-Regular-FFP.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Cayton';
+  src: url(../fontes/cayton/Cayton\ Demo.ttf) format('truetype');
+}
+
+
+html, body{
+    background-color: var(--azulescuro);
+}
+section, div {
+  scroll-margin-top: 8dvh; /* altura do menu */
+}
+
+
+:root{
+    --rosa: rgb(229, 71, 135);
+    --amarelo: rgb(231, 211, 154);
+    --laranja: rgb(241, 170, 96);
+    --azulmedio: rgb(0, 119, 182);
+    --azulmedio2: rgb(0, 62, 138);
+    --azulescuro: rgb(3, 4, 94);
+    --azulclaro: rgb(202, 240, 248);
+
+    --branco: white;
+
+    --azulopaco: rgb(3, 4, 94, 0.7); 
+    --cormenu: rgb(3, 4, 94, 0.8);
+    --sombra: rgba(3, 4, 94, 0.4);
+
+    --fonte1: "Stockport";
+    --fonte2: "Globet";
+    --fonte3: "Cayton";
+}
+
+
+/*FIXA MENU*/
+header#topo {
+  position: fixed;  
+  top: 0;            
+  left: 0;           
+  width: 100%;       
+  z-index: 1000;    
+  background-color: var(--cormenu); 
+}
+
+
+/*TÍTULO*/
+header#topo nav ul li#titulo{
+    color: var(--laranja);
+    margin: auto;
+    margin-left: 11dvw;
+    display: flex;
+
+    font-family: var(--fonte1);
+    font-size: 5dvw;
+    letter-spacing: 3px;
+}
+
+
+/*LOGO*/
+header#topo nav ul li img#logo{
+    height: 8vh;
+    position: absolute;
+    top: 0px;
+}
+
+
+/*MENU*/ 
+html, body header#topo nav{
+    display: block;
+    height: 8.5dvh;
+    width: auto;
+
+    position: relative;
+    top: 0px;
+}
+
+header#topo nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+    height: 9dvh;
+    gap: 20px;
+    margin: 0px;
+}
+
+header#topo nav ul li img#logo{
+    height: 8dvh;
+    position: absolute;
+    display: inline-block;
+    left: 0px;
+    top: 0px;
+
+}
+
+header#topo nav ul li label img#iconemenu{
+    position: relative;
+    
+    display: inline-block;
+    right: 0px;
+    top: 0px;
+    height: 8dvh;
+}
+
+header#topo nav ul li {
+  position: relative;
+}
+
+header#topo nav ul li a{
+    color: var(--laranja);
+    text-decoration: none;
+    padding: 10px;
+    font-family: var(--fonte3);
+}
+
+
+
+/*SUBMENU*/
+header#topo nav ul .submenu {
+  display: none;
+  position: absolute;
+  top: 100%;       /* aparece abaixo do trem de menu*/
+  right: 0;       
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  z-index: 10;
+  min-width: 150px;
+}
+
+/* Links do submenu */
+header#topo nav ul .submenu li a {
+  display: block;          /* ocupa toda a largura do item */
+  padding: 25px, 20px;      /* aumenta área clicável e fundo */
+  background-color: var(--azulopaco);
+  color: var(--laranja);
+  text-decoration: none;
+  white-space: nowrap;     /* evita quebra de linha no texto */
+  border-top: solid 0.5px var(--rosa);
+  border-bottom: solid 0.5px var(--rosa);
+  border-right: none;
+  border-left: solid 1px var(--rosa);
+  text-align: left;
+}
+
+
+/* Mostrar submenu quando checkbox marcado */
+#menu:checked ~ .submenu {
+  display: block;
+}
+
+
+/*CAPA*/
+img#capa{
+    width: 100%;
+    height: auto;
+    position: relative;
+    margin-top: 7dvh;
+}
+
+
+
+/*TRAILER*/
+#titulotrailer{
+  text-align: center;
+  margin: 20px 0px 5px 0px;
+  font-family: var(--fonte3);
+  font-size: 35px;
+  color: var(--rosa);
+}
+
+
+/*SINOPSE*/
+#titulosinopse{
+  text-align: center;
+  margin: 5px;
+  margin-top: 20px;
+  font-family: var(--fonte3);
+  font-size: 35px;
+  color: var(--rosa);
+}
+
+#textosinopse{
+  text-align: left;
+  font-family: var(--fonte2);
+  color: var(--branco);
+  font-size: 15px;
+}
+
+
+/*INFOS*/
+#infos {
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+#infos #tituloinfos{
+  text-align: center;
+  margin: 35px 0px 15px 0px;
+  font-family: var(--fonte3);
+  font-size: 35px;
+  color: var(--rosa);
+}
+
+#infos details {
+  background-color: var(--azulmedio2);
+  border: 1px solid var(--azulescuro);
+  border-radius: 5px;
+  margin-bottom: 15px;
+  padding: 10px 15px;
+}
+
+#infos details summary#pergunta {
+  cursor: pointer;
+  outline: none;
+  font-family: var(--fonte3);
+  font-size: 22px;
+  text-align: left;
+  color: var(--branco);
+}
+
+#infos details summary#pergunta span#grifar {
+    color: var(--laranja)
+}
+
+#infos details p#resposta {
+  margin-top: 10px;
+  font-size: 20px;
+  font-family: var(--fonte3);
+  color: var(--branco);
+  text-align: left;
+}
+
+
+/*PERSONAGENS*/
+#titulopersonagens{
+  text-align: center;
+  font-family: var(--fonte3);
+  font-size: 35px;
+  color: var(--rosa);
+  margin-top: 40px;
+}
+
+#bloco {
+  width: 60dvw;
+  margin: 9dvh auto;
+  background-color: var(--azulmedio2);
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--sombra);
+  text-align: center;
+  padding: 15px;
+}
+#bloco-iemanja{
+  width: 60dvw;
+  margin: 25px auto;
+  background-color: var(--azulmedio2);
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--sombra);
+  text-align: center;
+  padding: 15px;
+}
+
+#atores {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--sombra);
+}
+
+#ator {
+  font-size: 15px;
+  color: var(--azulclaro);
+  opacity: 0.5;
+  margin-top: 5px;
+  letter-spacing: 1px;
+}
+
+#personagem {
+  font-size: 30px;
+  font-family: var(--fonte3);
+  font-weight: bold;
+  color: var(--rosa);
+  margin-top: 10px;
+  box-shadow: 0 0 10px var(--azulmedio);
+  border-radius: 15px;
+  padding: 2px;
+  letter-spacing: 2px;
+}
+
+#explicacao {
+  font-size: 18px;
+  color: var(--branco);
+  margin-top: 10px;
+  letter-spacing: 1px;
+}
+
+
+
+/*FEEDBACK*/
+#feedback {
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+#feedback #titulofeedback{
+  color: var(--rosa);
+  margin-bottom: 20px;
+  font-family: var(--fonte3);
+  font-size: 35px;
+}
+
+#feedback iframe{
+    width: 100dvw; 
+    height: 50dvh;
+}
+
+
+
+/*Q&A*/
+#perguntas {
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+#perguntas #tituloperguntas{
+  text-align: center;
+  margin: 35px 0px 15px 0px;
+  font-family: var(--fonte3);
+  font-size: 35px;
+  color: var(--rosa);
+}
+
+#perguntas details {
+  background-color: var(--azulmedio2);
+  border: 1px solid var(--azulescuro);
+  border-radius: 5px;
+  margin-bottom: 15px;
+  padding: 10px 15px;
+}
+
+#perguntas details summary#pergunta {
+  cursor: pointer;
+  outline: none;
+  font-family: var(--fonte3);
+  font-size: 22px;
+  text-align: left;
+  color: var(--branco);
+}
+
+#perguntas details summary#pergunta span#grifar {
+    color: var(--laranja)
+}
+
+#perguntas details p#resposta {
+  margin-top: 10px;
+  font-size: 22px;
+  font-family: var(--fonte2);
+  color: var(--branco);
+  text-align: left;
+}
+
+
+
+/*RODAPÉ*/
+footer#rodape{
+  text-align: center;
+  padding: 15px;
+  margin: 20px 0px 15px 0px;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--amarelo);
+  display: flex;
+}

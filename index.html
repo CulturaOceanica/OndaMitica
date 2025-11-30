@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="imagens/logo.png" />
+    <link rel="stylesheet" href="css/estilo.css">
+    <title>A Onda Mítica</title>
+</head>
+
+<body>
+    <header id="topo">
+        <nav>
+            <ul>
+                <li>
+                    <a href="#">
+                        <img id="logo" src="imagens/logo.png" alt="logo Onda Mítica">
+                    </a>
+                </li>
+
+                <li id="titulo">A Onda Mítica</li>
+                <!--Checkbox-->
+                <input type="checkbox" id="menu" hidden>
+
+                <!--Label que funciona como botão-->
+                <li>
+                    <label for="menu">
+                        <img src="imagens/menu.png" alt="menu" id="iconemenu">
+                    </label>
+                </li>
+                <ul class="submenu">
+                    <li><a href="#trailer">Trailer</a></li>
+                    <li><a href="#sinopse">Sinopse</a></li>
+                    <li><a href="#infos">Informações</a></li>
+                    <li><a href="#personagens">Personagens</a></li>
+                    <li><a href="#feedback">Feedback</a></li>
+                    <li><a href="#perguntas">Perguntas</a></li>
+                </ul>
+
+            </ul>
+        </nav>
+    </header>
+
+
+    <!--CAPA-->
+    <img id="capa" src="imagens/Capa2.jpg" alt="ESCREVER">
+
+
+    <!--TRAILER-->
+    <!--Usar video-->
+    <section id="trailer">
+        <div id="titulotrailer">Assista à prévia: </div>
+        <video width="100%" height="auto" controls>
+    <source src="video/trailer.mp4" type="video/mp4">
+    Seu navegador não suporta o vídeo.
+  </video>
+
+    </section>
+
+
+    <!--SINOPSE-->
+    <div id="sinopse">
+        <div id="titulosinopse">Sinopse</div>
+        <p id="textosinopse">Em um talk show único e mágico, comandado pela Rainha do Mar, Iemanjá, divindades e criaturas lendárias das águas se reúnem para discutir os desafios contemporâneos dos rios e oceanos. Entre humor, ironia e poesia, convidados como Poseidon, o boto-cor-de-rosa, Iara, Percy Jackson e o imponente Leviatã revelam suas visões sobre a cultura, o folclore e a poluição que ameaça seus domínios.  
+
+Entre críticas afiadas e mensagens de esperança, o programa mistura mitologia, folclore brasileiro e atualidade ambiental, lembrando ao público que cada gota d’água carrega história, memória e vida.  
+
+No fim, fica o recado: cuidar dos mares e rios é preservar nossa própria existência, porque o mar devolve tudo — até os plásticos e os carmas.
+        </p>
+    </div>
+
+
+     <!--INFORMAÇÕES-->
+    <div id="infos">
+        <div id="tituloinfos">Informações</div>
+
+        <details>
+            <summary id="pergunta"><span id="grifar">Onde será apresentado?</span></summary>
+                <p id="resposta">Sala 428, Bloco D, IFSULDEMINAS - Campus Passos</p>
+        </details>
+        <details>
+            <summary id="pergunta"><span id="grifar">Quais os dias de exibição?</span></summary>
+                <p id="resposta">02 à 04 de Dezembro (Terça, Quarta e Quinta)</p>
+        </details>
+        <details>
+            <summary id="pergunta"><span id="grifar">Qual o horário de exibição?</span></summary>
+                <p id="resposta">Das 07:00 até 12:30 em todos os dias de exibição</p>
+        </details>
+    </div>
+
+
+    <!--APRESENTANDO OS ATORES-->
+    <div id="personagens">
+        <div id="titulopersonagens">Conheça os personagens</div>
+        <div id="bloco-iemanja">
+            <img src="imagens/iemanja.jpg" id="atores">
+            <div id="ator">Mariana Barbosa</div>
+            <div id="personagem">IEMANJÁ</div>
+            <div id="explicacao">Iemanjá é a rainha do mar nas religiões afro-brasileiras, símbolo de maternidade,
+                proteção e força. Originada da tradição iorubá, é vista como a grande mãe das águas e dos vivos. No
+                Brasil, é muito celebrada em 2 de fevereiro, quando devotos oferecem flores e pedidos ao mar em busca de
+                cuidado e bênçãos.</div>
+        </div>
+
+        <div id="bloco">
+            <img src="imagens/poseidon.jpg" id="atores">
+            <div id="ator">Bianca Araújo</div>
+            <div id="personagem">POSEIDON</div>
+            <div id="explicacao">Poseidon é o deus grego dos mares, dos terremotos e dos cavalos. Irmão de Zeus e Hades,
+                é poderoso e temperamental, capaz de causar tempestades ou proteger navegadores. Com seu tridente,
+                controla as águas e simboliza força, instabilidade e grandeza. É pai de vários heróis,
+                incluindo Percy Jackson.</div>
+        </div>
+
+        <div id="bloco">
+            <img src="imagens/boto.jpg" id="atores">
+            <div id="ator">Thalysson Ramos</div>
+            <div id="personagem">BOTO</div>
+            <div id="explicacao">O boto-cor-de-rosa é um golfinho amazônico famoso no folclore brasileiro. A lenda diz
+                que ele se transforma em um homem bonito nas festas, seduz mulheres e depois volta ao rio. No mundo
+                real, é um animal inteligente dos rios da Amazônia, símbolo da natureza e da cultura amazônica.</div>
+        </div>
+
+        <div id="bloco">
+            <img src="imagens/iara.jpg" id="atores">
+            <div id="ator">Isabelle Lima</div>
+            <div id="personagem">IARA</div>
+            <div id="explicacao">Iara é uma figura do folclore brasileiro, uma sereia das águas doces que vive nos rios
+                da Amazônia. Descrita como muito bela e encantadora, ela atrai pessoas com sua voz hipnótica. Sua imagem
+                mistura encanto, perigo e a força misteriosa dos rios amazônicos, simbolizando tanto o fascínio quanto o
+                respeito pela natureza.</div>
+        </div>
+
+        <div id="bloco">
+            <img src="imagens/percy.jpg" id="atores">
+            <div id="ator">Lucas Pimenta</div>
+            <div id="personagem">PERCY</div>
+            <div id="explicacao">Percy Jackson é o protagonista da série de Rick Riordan, um adolescente que descobre
+                ser meio-sangue, filho de Poseidon. Ele enfrenta monstros da mitologia grega, vive aventuras para salvar
+                o mundo e aprende a lidar com seus poderes ligados à água. Corajoso, leal e impulsivo, Percy é o herói
+                que une amigos e luta contra forças que ameaçam os deuses e os humanos.</div>
+        </div>
+
+        <div id="bloco">
+            <img src="imagens/leviata.jpg" id="atores">
+            <div id="ator">Ana Beatriz Souza</div>
+            <div id="personagem">LEVIATÃ</div>
+            <div id="explicacao">O Leviatã é uma criatura marinha gigantesca presente em tradições antigas,
+                especialmente na Bíblia. É visto como um monstro poderoso, símbolo do caos das profundezas e da força
+                incontrolável dos mares.</div>
+        </div>
+    </div>
+
+
+
+    <!--FEEDBACK-->
+    <section id="feedback">
+        <div id="titulofeedback">Conheça o nosso trabalho e deixe seu Feedback</div>
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf1HxcYYLOc6TzqD9oYEiqWVF0IAEkixvwiBLbjYJm96fmAaQ/viewform?embedded=true" 
+        frameborder="0" marginheight="0" marginwidth="0">
+            Carregando…
+        </iframe>
+    </section>
+
+
+    <!--PERGUNTAS-->
+    <section id="perguntas">
+        <div id="tituloperguntas">Respondendo algumas perguntas</div>
+
+        <details>
+            <summary id="pergunta"><span id="grifar">Sobre o que é esse trabalho?</span></summary>
+                <p id="resposta"> Esse trabalho é feito pelos alunos do curso Técnico Intregado ao Ensino Médio do
+                    IFSULDEMINAS - Campus Passos. Nesse trabalho, abordamos o tema Cultura Oceânica, e também 
+                    os mitos frequentes em relação à cultura ligada ao oceano. O foco desse trabalho é promover a 
+                    consciência sobre a importância da saúde do oceano e do bem estar do planeta. Todo os integrados
+                    se reunem para proporcionar a vocês, visitantes, um momento de aprendizado e muito conhecimento, 
+                    de forma prazerosa e descontraída.</p>
+        </details>
+
+        <details>
+            <summary id="pergunta"><span id="grifar">Cultura Oceânica, o que é?</span></summary>
+                <p id="resposta">Cultura oceânica é a compreensão da relação entre a humanidade e o oceano, reconhecendo
+                    a
+                    influência do oceano na vida e a nossa influência sobre ele. Este movimento global promove a
+                    conscientização sobre a importância dos oceanos para o clima, a produção de oxigênio, a economia e a
+                    sustentabilidade do planeta, buscando educar a sociedade sobre o papel essencial do oceano e
+                    inspirar ações para sua preservação</p>
+        </details>
+
+        <details>
+            <summary id="pergunta"><span id="grifar">Como nós de Minas Gerais influenciamos no oceano?</span></summary>
+                <p id="resposta"> A influência de Minas Gerais no oceano ocorre principalmente por meio dos sistemas
+                    fluviais e das atividades humanas, como a mineração e a agricultura, que transportam materiais e
+                    poluentes para os rios que, por sua vez, deságuam no Oceano Atlântico. </p>
+        </details>
+
+        <details>
+            <summary id="pergunta"><span id="grifar">Quais são as principais ameaças à saúde dos oceanos
+                    atualmente?</span></summary>
+                <p id="resposta">A poluição (plástico, química e esgoto), as mudanças climáticas (aquecimento,
+                    acidificação e perda de oxigênio) e a sobrepesca (pesca destrutiva e excessiva). Outras ameaças
+                    incluem a destruição de habitats, como recifes de coral e manguezais, e o aumento da poluição
+                    sonora, essas são umas das principais causas que causam grande destruição em nosso oceano.</p>
+        </details>
+
+        <details>
+            <summary id="pergunta"><span id="grifar">O que cada pessoa pode fazer no dia a dia para proteger o
+                    oceano?</span> </summary>
+                <p id="resposta">Para ajudarmos a proteger o oceano, podemos:<br> 
+                    utilizar sacolas reutilizáveis; garrafas de
+                    água
+                    recarregáveis; evitar talheres, pratos e copos plásticos descartáveis; utilizar produtos com
+                    embalagens
+                    de vidro ou papel em vez de plástico; evitar itens de higiene e limpeza, como escovas de dente e
+                    buchas
+                    plásticas, por opções biodegradáveis (bambu, bucha vegetal).
+
+                </p>
+        </details>
+
+        <details>
+            <summary id="pergunta"><span id="grifar">Como o oceano afeta o clima?</span></summary>
+                <p id="resposta">Os oceanos regulam o clima ao absorver e redistribuir calor através das correntes,
+                    funcionando como um sistema de resfriamento global. Eles também absorvem cerca de um terço do
+                    dióxido de carbono (CO₂) emitido, ajudando a amenizar o aquecimento global. Essa função de
+                    armazenamento e transporte de calor e CO₂ garante um clima mais estável, evitando variações bruscas
+                    de temperatura na Terra. </p>
+        </details>
+    </section>
+
+    <footer id="rodape"> 
+       © 2025 2° ano de Cultura – Grupo Audiovisual, IFSULDEMINAS Campus Passos. Todos os direitos reservados.<br>
+        Autores: Maria E. Martins e Kayke A. Marinho.<br>
+    </footer>
+
+</body>
+
+</html>
